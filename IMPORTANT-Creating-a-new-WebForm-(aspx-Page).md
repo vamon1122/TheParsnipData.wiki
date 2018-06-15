@@ -13,6 +13,6 @@ FINALLY, PUT THIS CODE IN "Page_Load"
 MyAccount = new Account();
 if (!MyAccount.LogIn())
 {
-    Response.Redirect("LogInBarrier.aspx?url=Home.aspx");
+    Response.Redirect("LogInBarrier.aspx?url=YourPage.aspx");
 }
 `

@@ -7,7 +7,7 @@ THEN GIVE THE PAGE A PRIVATE MEMBER CALLED MYACCOUNT
 
 `private Account MyAccount;`
 
-FINALLY, PUT THIS CODE IN "Page_Load"
+FINALLY, PUT THIS CODE IN "Page_Load". REPLACE "YourPage.aspx" WITH YOUR PAGE NAME
 
 `
 MyAccount = new Account();
